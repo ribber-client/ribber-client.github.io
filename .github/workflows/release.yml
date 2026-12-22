@@ -1,0 +1,22 @@
+# Legt zu jeder Markierung v<Version> eine Release mit Setup und ZIP an. GitHub zählt dort jeden Download mit.
+# Alte Releases nie löschen, ihre Zahlen gehören zum Zähler auf der Webseite.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Setup und ZIP an die Release hängen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --quiet --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY.git" seite
+          cd seite
+          version="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" "download/Ribber-Setup-$version.exe" "download/Ribber-$version.zip" \
+            --title "Ribber $version" --notes-from-tag --verify-tag
