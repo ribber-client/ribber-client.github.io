@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ribber, ein Minecraft-Launcher für Windows</title>
-<meta name="description" content="Ribber startet Minecraft mit fertigen Mod-Profilen, eigenem HUD, Skin-Maker und Editor für Texture Packs. Kostenlos für Windows 10 und 11.">
-<meta property="og:title" content="Ribber">
+<title>Ribber Client, Minecraft-Launcher für Windows</title>
+<meta name="description" content="Ribber Client startet Minecraft mit fertigen Mod-Profilen, eigenem HUD, Skin-Maker und Editor für Texture Packs. Kostenlos für Windows 10 und 11.">
+<link rel="canonical" href="https://ribber-client.github.io/">
+<meta property="og:site_name" content="Ribber Client">
+<meta property="og:title" content="Ribber Client">
 <meta property="og:description" content="Minecraft-Launcher mit fertigen Mod-Profilen, HUD, Skin-Maker und Editor für Texture Packs.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ribber-client.github.io/">
@@ -13,6 +15,20 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="bilder/ribber.png">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {"@type": "WebSite", "name": "Ribber Client", "alternateName": "Ribber", "url": "https://ribber-client.github.io/", "inLanguage": "de"},
+    {
+      "@type": "SoftwareApplication", "name": "Ribber Client", "alternateName": "Ribber", "url": "https://ribber-client.github.io/",
+      "description": "Minecraft-Launcher für Windows mit fertigen Mod-Profilen, HUD, Skin-Maker und Editor für Texture Packs.",
+      "applicationCategory": "GameApplication", "operatingSystem": "Windows 10, Windows 11", "inLanguage": "de",
+      "image": "https://ribber-client.github.io/bilder/launcher.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="szene" aria-hidden="true"><img src="bilder/winterland.jpg" alt=""><canvas id="schnee"></canvas></div>
@@ -33,7 +49,7 @@
   <section class="anfang">
     <div>
       <h1>Minecraft starten, Mods sind schon drin.</h1>
-      <p>Ribber ist ein Launcher für Windows. Er bringt zwei fertige Profile, ein eigenes HUD, einen Skin-Maker und einen Editor für Texture Packs mit. Kostenlos.</p>
+      <p>Ribber Client ist ein Minecraft-Launcher für Windows. Er bringt zwei fertige Profile, ein eigenes HUD, einen Skin-Maker und einen Editor für Texture Packs mit. Kostenlos.</p>
       <div class="knoepfe">
         <a class="knopf" data-datei="setup" href="https://github.com/ribber-client/ribber-client.github.io/releases/download/v0.3.0/Ribber-Setup-0.3.0.exe" download>Herunterladen</a>
         <a class="knopf zweit" data-datei="zip" href="https://github.com/ribber-client/ribber-client.github.io/releases/download/v0.3.0/Ribber-0.3.0.zip" download>ZIP ohne Installation</a>

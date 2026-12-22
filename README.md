@@ -1,6 +1,6 @@
-# Ribber
+# Ribber Client
 
-Minecraft-Launcher für Windows.
+Ribber Client ist ein kostenloser Minecraft-Launcher für Windows, mit fertigen Mod-Profilen, HUD, Skin-Maker und Editor für Texture Packs.
 
 Webseite und Download: https://ribber-client.github.io/
 
