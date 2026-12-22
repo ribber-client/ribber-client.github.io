@@ -1,5 +1,5 @@
 "use strict";
-/* Ribber-Webseite: Schnee, Abdunkeln beim Scrollen, Skin-Figur zum Ausprobieren. Die Figur selbst steckt in figur.js. */
+/* Ribber-Webseite: Schnee, Abdunkeln beim Scrollen, Download-Zähler, Skin-Figur zum Ausprobieren. Die Figur selbst steckt in figur.js. */
 
 const ruhig = matchMedia("(prefers-reduced-motion: reduce)");
 const finde = (s) => document.querySelector(s);
@@ -57,6 +57,27 @@ finde("#schneeKnopf").addEventListener("click", () => {
   schneeSchalten(!schnee.an);
   try { localStorage.setItem("schnee", schnee.an ? "an" : "aus"); } catch { /* privates Fenster */ }
 });
+
+/* ---------- Downloads ---------- */
+// GitHub zählt mit, wie oft jede Datei einer Release geladen wurde, hier steht die Summe über alle Versionen.
+// data-stand ist die Zahl vom letzten Hochladen, falls GitHub gerade nicht antwortet
+(async () => {
+  const feld = finde("#zaehler"), zahl = feld.querySelector("b"), schreiben = (n) => { zahl.textContent = Math.round(n).toLocaleString("de-DE"); };
+  let summe = Number(feld.dataset.stand);
+  try {
+    const r = await fetch("https://api.github.com/repos/ribber-client/ribber-client.github.io/releases?per_page=100", { signal: AbortSignal.timeout(6000) });
+    if (r.ok) summe = (await r.json()).flatMap((v) => v.assets).reduce((s, d) => s + d.download_count, 0);
+  } catch { /* ohne Internet oder zu viele Anfragen */ }
+  schreiben(summe);
+  feld.hidden = false;
+  if (ruhig.matches || summe < 5) return;
+  const beginn = performance.now(), schritt = (zeit) => {
+    const t = Math.min(1, Math.max(0, zeit - beginn) / 900);
+    schreiben(summe * (1 - (1 - t) ** 3));
+    if (t < 1) requestAnimationFrame(schritt);
+  };
+  requestAnimationFrame(schritt);
+})();
 
 /* ---------- Figur ---------- */
 const NAMEN = { haut: "Haut", haare: "Haare", augen: "Augen", oberteil: "Oberteil", hose: "Hose", schuhe: "Schuhe" };

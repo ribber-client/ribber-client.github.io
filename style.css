@@ -59,6 +59,8 @@ li + li { margin-top: 7px; }
 .anfang p { font-size: 18.5px; max-width: 34ch; }
 .anfang .knoepfe { margin: 28px 0 14px; }
 .anfang .klein { font-size: 14.5px; max-width: none; }
+.zaehler { margin-top: 14px; font-size: 15.5px !important; }
+.zaehler b { font: 600 25px/1 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; color: var(--text); font-variant-numeric: tabular-nums; margin-right: 3px; }
 .bild { border-radius: 14px; border: 1px solid var(--rand); box-shadow: 0 34px 70px -26px rgba(0, 0, 0, .75); width: 100%; }
 .anfang .bild { width: calc(100% + max(0px, (100vw - var(--breite)) / 2 - 72px)); max-width: 860px; }
 

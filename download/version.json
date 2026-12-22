@@ -1,6 +1,13 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.0",
   "neu": {
+    "0.3.0": [
+      "Neue Seite „Texturen“: eigene Texture Packs für alle Blöcke oder nur für einzelne",
+      "Blöcke direkt in 3D bemalen, auch Truhen, Türen und Betten",
+      "Eigene Bilder auf Blöcke legen und zuschneiden",
+      "Fertige Packs kommen mit einem Klick ins Spiel oder als ZIP heraus",
+      "Behoben: Texture Packs, die genau zur Version passen, blieben im Spiel aus"
+    ],
     "0.2.1": [
       "Videos und Wallpaper Engine als Hintergrund gehen jetzt auf jedem PC, ohne Zusatzprogramm",
       "Ribber sagt gleich beim Hinzufügen, wenn Windows eine Datei nicht lesen kann",
@@ -17,14 +24,14 @@
     ]
   },
   "dateien": {
-    "Ribber-Setup-0.2.1.exe": {
-      "bytes": 14807040,
-      "sha256": "72a68fb0696c58ede32ca86aa313a3c0e394da963a7bd753b18c401f7d28771f"
+    "Ribber-Setup-0.3.0.exe": {
+      "bytes": 14942720,
+      "sha256": "0d803180c61f8f6efecd959e19eba5fc0c19a12163adcb4a98f93d7250a04e6f"
     },
-    "Ribber-0.2.1.zip": {
-      "bytes": 14691510,
-      "sha256": "64faf3437ad45d0f0e59cb7cbec4834eb1e6feb15a5e3de9c4b5124ac7a811e3"
+    "Ribber-0.3.0.zip": {
+      "bytes": 14827126,
+      "sha256": "d3b21548c8ecd474dcc3a003ea87d60ba89c87600a71fd770b0076688f967805"
     }
   },
-  "signatur": "XbpPdgQg8g3vyZ6OmP6uFE8E3HSb3j+bbCBQ23dAn8lEjMgzRDHFqFTVt35fH7VsUy98YT6qFuUOZzWT5fz8O/xZZx2Rjl0qogHC94Nu3cURi5syeMa2IgGciYDC8EoHI1i30Tsw+oQonrQ7M6kGCxus15LIUAp/Xxt0lClNWhG8Nn91R0CiONgD0J00WSE41N5MYD5tMnDIRTNv/y+Z1sKkKVOgp0FKD5ZkUftOotNZ8N0SIdPl2iaRVCQTyPdefFGZYXLYIVnX3YGi9LG2EBDf3mnCxjtCxF223SQABSXsnV+fjFLhCsk2S9KW5S/lQCEdUnLGN4Ci90uWvZmwncQ5XBGyk6psbnSglFTWF0yPFB9n3LtdsGsrjWoHyH4dZ6dcJJ3L8tSeX47t0+xxKvoPv/gFzVZUkfsXtGXSMw9ueMv1+zcpawxLeKfsyeJu9EhJwgbwBDhkWCKYNAvwwtWqFx1uEuU3M3+jBGpvkYNwm+wtNGUHCUn/S7QTwh5A"
+  "signatur": "QvkTc+3QxYaPjnZecRjEGlZI+tWnmblmdjEmi4+lCJs7DhMtZ7inA7uaHacZn7B4TYX0h3+XZa4ymUhmLQ5jZAkHSyqoi0c9sHAKvJ68BlS2IEXVlh1cz5hUkk+R1k7Lx+9UJsc3pTYKv1gf+egb1oio91EdPEGOhmhVRiLKVmr1UPTFQ2wIWFZKev0bZ0U4Xe/ddApBhFQPGbQ8RkvPtWe7Dn10d41s2kiX0AhSm350Snc+jZywMLyzqy8GUYNy5hXuMDVugSdoy4JvhPIEFCwXgiJOdAQt6a5vvkzVKCSOwLueBRB0D7DRM5x+CxGWCEO1H812vnLO6UIjL/hVip1LsfNIDORoKpqfDi7DuE8DTK2j3R2DZJiqCtxeJOyG5txEQ53VFrj4oAhvWSlaOU3VPyvm9wDdArHAf9M6oYf+fBqRcnqaeTENGcQ7Z0bU9spIjK0EtOS9fM3YtGLbeNzPOAVt6cdtHlQGhQnTuDUKvtXqEvpJf6y9+hEWoFtd"
 }

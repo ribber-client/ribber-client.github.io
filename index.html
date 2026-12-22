@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ribber, ein Minecraft-Launcher für Windows</title>
-<meta name="description" content="Ribber startet Minecraft mit fertigen Mod-Profilen, eigenem HUD und Skin-Maker. Kostenlos für Windows 10 und 11.">
+<meta name="description" content="Ribber startet Minecraft mit fertigen Mod-Profilen, eigenem HUD, Skin-Maker und Editor für Texture Packs. Kostenlos für Windows 10 und 11.">
 <meta property="og:title" content="Ribber">
-<meta property="og:description" content="Minecraft-Launcher mit fertigen Mod-Profilen, HUD und Skin-Maker.">
+<meta property="og:description" content="Minecraft-Launcher mit fertigen Mod-Profilen, HUD, Skin-Maker und Editor für Texture Packs.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ribber-client.github.io/">
 <meta property="og:image" content="https://ribber-client.github.io/bilder/launcher.jpg">
@@ -23,6 +23,7 @@
     <a href="#profile">Profile</a>
     <a href="#spiel">Im Spiel</a>
     <a href="#skins">Skins</a>
+    <a href="#texturen">Texturen</a>
     <a href="#fragen">Fragen</a>
     <a class="knopf klein" href="#download">Herunterladen</a>
   </nav>
@@ -32,12 +33,13 @@
   <section class="anfang">
     <div>
       <h1>Minecraft starten, Mods sind schon drin.</h1>
-      <p>Ribber ist ein Launcher für Windows. Er bringt zwei fertige Profile, ein eigenes HUD und einen Skin-Maker mit. Kostenlos.</p>
+      <p>Ribber ist ein Launcher für Windows. Er bringt zwei fertige Profile, ein eigenes HUD, einen Skin-Maker und einen Editor für Texture Packs mit. Kostenlos.</p>
       <div class="knoepfe">
-        <a class="knopf" data-datei="setup" href="download/Ribber-Setup-0.2.1.exe" download>Herunterladen</a>
-        <a class="knopf zweit" data-datei="zip" href="download/Ribber-0.2.1.zip" download>ZIP ohne Installation</a>
+        <a class="knopf" data-datei="setup" href="https://github.com/ribber-client/ribber-client.github.io/releases/download/v0.3.0/Ribber-Setup-0.3.0.exe" download>Herunterladen</a>
+        <a class="knopf zweit" data-datei="zip" href="https://github.com/ribber-client/ribber-client.github.io/releases/download/v0.3.0/Ribber-0.3.0.zip" download>ZIP ohne Installation</a>
       </div>
-      <p class="klein">Version <span data-wert="version">0.2.1</span>, <span data-wert="setup-mb">15</span> MB, Windows 10 und 11</p>
+      <p class="klein">Version <span data-wert="version">0.3.0</span>, <span data-wert="setup-mb">15</span> MB, Windows 10 und 11</p>
+      <p class="zaehler" id="zaehler" data-stand="0" hidden><b>0</b> Mal heruntergeladen</p>
     </div>
     <img class="bild" src="bilder/launcher.jpg" width="1400" height="875" alt="Startseite von Ribber mit den Profilen Normal und PvP">
   </section>
@@ -95,6 +97,22 @@
     <img class="bild einzeln" loading="lazy" src="bilder/skin-maker.jpg" width="1400" height="875" alt="Skin-Maker in Ribber: links die Werkzeuge, in der Mitte die Figur, rechts die Vorlage und die Farben">
   </section>
 
+  <section id="texturen">
+    <h2>Eigene Texture Packs</h2>
+    <p class="schmal">Änder alle Blöcke auf einmal oder mal sie einzeln an. Als Vorlage nimmt Ribber die Texturen aus deinem Minecraft.</p>
+    <ul class="schmal">
+      <li>Stile wie Comic, Pastell oder Neon, dazu Farbe, Kontrast und Auflösung</li>
+      <li>Für alle Blöcke oder nur für eine Gruppe, zum Beispiel Holz</li>
+      <li>Ein eigenes Bild auf einen Block oder über alle legen</li>
+      <li>Direkt auf dem 3D-Block malen, auch auf Truhen, Türen und Betten</li>
+      <li>Fertige Packs mit einem Klick ins Spiel holen oder als ZIP weitergeben</li>
+    </ul>
+    <div class="zwei-bilder">
+      <figure><img class="bild" loading="lazy" src="bilder/texturen-alle.jpg" width="1400" height="875" alt="Alle Blöcke im Comic-Stil, rechts die Regler"><figcaption>Alle Blöcke auf einmal</figcaption></figure>
+      <figure><img class="bild" loading="lazy" src="bilder/texturen-block.jpg" width="1400" height="875" alt="Ein einzelner Block im Editor, links die Werkzeuge, rechts die Textur und die Farben"><figcaption>Ein einzelner Block</figcaption></figure>
+    </div>
+  </section>
+
   <section>
     <h2>Außerdem</h2>
     <dl class="liste">
@@ -112,16 +130,16 @@
     <div class="glas dateien">
       <div class="datei">
         <div><b>Setup</b><span>Mit Eintrag im Startmenü, ohne Admin-Rechte</span></div>
-        <a class="knopf" data-datei="setup" href="download/Ribber-Setup-0.2.1.exe" download>Setup, <span data-wert="setup-mb">15</span> MB</a>
+        <a class="knopf" data-datei="setup" href="https://github.com/ribber-client/ribber-client.github.io/releases/download/v0.3.0/Ribber-Setup-0.3.0.exe" download>Setup, <span data-wert="setup-mb">15</span> MB</a>
       </div>
       <div class="datei">
         <div><b>ZIP</b><span>Entpacken und Ribber.exe öffnen</span></div>
-        <a class="knopf zweit" data-datei="zip" href="download/Ribber-0.2.1.zip" download>ZIP, <span data-wert="zip-mb">15</span> MB</a>
+        <a class="knopf zweit" data-datei="zip" href="https://github.com/ribber-client/ribber-client.github.io/releases/download/v0.3.0/Ribber-0.3.0.zip" download>ZIP, <span data-wert="zip-mb">15</span> MB</a>
       </div>
       <details>
         <summary>Prüfsummen (SHA-256)</summary>
-        <p>Setup<code data-wert="setup-sha">72a68fb0696c58ede32ca86aa313a3c0e394da963a7bd753b18c401f7d28771f</code></p>
-        <p>ZIP<code data-wert="zip-sha">64faf3437ad45d0f0e59cb7cbec4834eb1e6feb15a5e3de9c4b5124ac7a811e3</code></p>
+        <p>Setup<code data-wert="setup-sha">0d803180c61f8f6efecd959e19eba5fc0c19a12163adcb4a98f93d7250a04e6f</code></p>
+        <p>ZIP<code data-wert="zip-sha">d3b21548c8ecd474dcc3a003ea87d60ba89c87600a71fd770b0076688f967805</code></p>
       </details>
     </div>
     <div class="paar gleich">
@@ -155,7 +173,7 @@
       <details><summary>Sieht Ribber mein Passwort?</summary><p>Nein. Du meldest dich im Browser bei Microsoft an, das übernimmt der Prism Launcher. Die Anmeldung bleibt auf deinem PC.</p></details>
       <details><summary>Ist das PvP-Profil auf Servern erlaubt?</summary><p>Das legt jeder Server selbst fest. Das Profil hat keine Minimap und nichts, was dir im Kampf hilft, außer Zoom und HUD. Schau im Zweifel in die Regeln.</p></details>
       <details><summary>Kann ich meine alten Welten mitnehmen?</summary><p>Ja. Öffne im Profil unter „Mehr“ den Ordner „Welten“ und kopier deine Welt hinein.</p></details>
-      <details><summary>Wo liegen meine Daten?</summary><p>In C:\Users\dein Name\Ribber. Dort sind Profile, Welten, Skins und Einstellungen.</p></details>
+      <details><summary>Wo liegen meine Daten?</summary><p>In C:\Users\dein Name\Ribber. Dort sind Profile, Welten, Skins, Texture Packs und Einstellungen.</p></details>
       <details><summary>Wie bekomme ich Updates?</summary><p>Von selbst. Ribber lädt eine neue Version im Hintergrund, beim nächsten Öffnen ist sie da. Abschalten kannst du das unter Optionen, Hilfe.</p></details>
       <details><summary>Wie werde ich Ribber wieder los?</summary><p>In den Windows-Einstellungen unter Apps. Deine Welten bleiben dabei liegen. Den Datenordner kannst du danach selbst löschen.</p></details>
       <details><summary>Gibt es Ribber für Mac oder Linux?</summary><p>Nein.</p></details>
@@ -163,11 +181,13 @@
   </section>
 
   <section>
-    <h2>Neu in <span data-wert="version">0.2.1</span></h2>
+    <h2>Neu in <span data-wert="version">0.3.0</span></h2>
     <ul class="schmal" data-liste="neu">
-      <li>Videos und Wallpaper Engine als Hintergrund gehen jetzt auf jedem PC, ohne Zusatzprogramm</li>
-      <li>Ribber sagt gleich beim Hinzufügen, wenn Windows eine Datei nicht lesen kann</li>
-      <li>Vorschaubilder sind viel schneller da</li>
+      <li>Neue Seite „Texturen“: eigene Texture Packs für alle Blöcke oder nur für einzelne</li>
+      <li>Blöcke direkt in 3D bemalen, auch Truhen, Türen und Betten</li>
+      <li>Eigene Bilder auf Blöcke legen und zuschneiden</li>
+      <li>Fertige Packs kommen mit einem Klick ins Spiel oder als ZIP heraus</li>
+      <li>Behoben: Texture Packs, die genau zur Version passen, blieben im Spiel aus</li>
     </ul>
   </section>
 </main>
@@ -175,7 +195,7 @@
 <footer>
   <p>Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.</p>
   <p>Ribber nutzt den <a href="https://prismlauncher.org/">Prism Launcher</a> (GPL-3.0) und lädt Mods von <a href="https://modrinth.com/">Modrinth</a>. Die Mods gehören ihren Entwicklern.</p>
-  <p>Diese Seite setzt keine Cookies und lädt nichts von anderen Servern.</p>
+  <p>Diese Seite setzt keine Cookies. Downloads und Download-Zahl kommen von GitHub.</p>
   <p class="unten"><a href="impressum.html">Impressum und Datenschutz</a><button type="button" id="schneeKnopf" aria-pressed="true">Schnee aus</button></p>
 </footer>
 
