@@ -1,6 +1,11 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "neu": {
+    "0.2.1": [
+      "Videos und Wallpaper Engine als Hintergrund gehen jetzt auf jedem PC, ohne Zusatzprogramm",
+      "Ribber sagt gleich beim Hinzufügen, wenn Windows eine Datei nicht lesen kann",
+      "Vorschaubilder sind viel schneller da"
+    ],
     "0.2.0": [
       "Ribber hält sich selbst aktuell",
       "Konto-Seite: Konten wechseln, Anmeldung erneuern, Spielzeit sehen",
@@ -12,14 +17,14 @@
     ]
   },
   "dateien": {
-    "Ribber-Setup-0.2.0.exe": {
-      "bytes": 14793216,
-      "sha256": "726f395e8fb89b8675ad63634517fcb308e24837b256a32eb58233d5b158052f"
+    "Ribber-Setup-0.2.1.exe": {
+      "bytes": 14807040,
+      "sha256": "72a68fb0696c58ede32ca86aa313a3c0e394da963a7bd753b18c401f7d28771f"
     },
-    "Ribber-0.2.0.zip": {
-      "bytes": 14677901,
-      "sha256": "d51d64fbaf37f88386bef5500fb821fdc312841aecff4073bbf5694be764caa2"
+    "Ribber-0.2.1.zip": {
+      "bytes": 14691510,
+      "sha256": "64faf3437ad45d0f0e59cb7cbec4834eb1e6feb15a5e3de9c4b5124ac7a811e3"
     }
   },
-  "signatur": "SlEDXp3HfEUVpSN3uw8drBB6zi8+9MeeEX/qEWlJ1xuUn53OitsdAa65NhSsfgzCsGKfBvH35aHp8hLZOfqwXzvszZpW4aFzke8ERGZySWTz+c1Pf5Avi+AhPe9VJLe/ko/KAnDMxnb0mJbl0JGyf/kLEwAmcQEJ8bmy7rn7N1+kfUa+Avgd4t50owmayO1vLd+en9WLgWFUCY/8nKjsDIBRQmTWU9PsmwaUsTV0z36nOsbgWj3BGwuZSCDj8S7HlLOlQKlBKwt7veLqJ1dsgV+hLgAeBjlYK1h4E1KS1g4Ugddl2RU696t1PjspgQ793o15Ie2HiWjAMgjada9Z06fFJKaBNln2aKaWE521uA9VpltBIa4auDoO150+5Rb1Bd3NqQAe9MLu8sR9RTCTkRiV8HL1MGtK4LBSNkCXY3fev8t9oDxuzWqS+hCcwB+EcDXskuYBdjyVwXhqI7Su5CHpFY5KQr4q9nRu10+2ZiB8ywIHYU2Xa7sfz98LWQFn"
+  "signatur": "XbpPdgQg8g3vyZ6OmP6uFE8E3HSb3j+bbCBQ23dAn8lEjMgzRDHFqFTVt35fH7VsUy98YT6qFuUOZzWT5fz8O/xZZx2Rjl0qogHC94Nu3cURi5syeMa2IgGciYDC8EoHI1i30Tsw+oQonrQ7M6kGCxus15LIUAp/Xxt0lClNWhG8Nn91R0CiONgD0J00WSE41N5MYD5tMnDIRTNv/y+Z1sKkKVOgp0FKD5ZkUftOotNZ8N0SIdPl2iaRVCQTyPdefFGZYXLYIVnX3YGi9LG2EBDf3mnCxjtCxF223SQABSXsnV+fjFLhCsk2S9KW5S/lQCEdUnLGN4Ci90uWvZmwncQ5XBGyk6psbnSglFTWF0yPFB9n3LtdsGsrjWoHyH4dZ6dcJJ3L8tSeX47t0+xxKvoPv/gFzVZUkfsXtGXSMw9ueMv1+zcpawxLeKfsyeJu9EhJwgbwBDhkWCKYNAvwwtWqFx1uEuU3M3+jBGpvkYNwm+wtNGUHCUn/S7QTwh5A"
 }
