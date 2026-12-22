@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ribber, ein Minecraft-Launcher für Windows</title>
+<meta name="description" content="Ribber startet Minecraft mit fertigen Mod-Profilen, eigenem HUD und Skin-Maker. Kostenlos für Windows 10 und 11.">
+<meta property="og:title" content="Ribber">
+<meta property="og:description" content="Minecraft-Launcher mit fertigen Mod-Profilen, HUD und Skin-Maker.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ribber-client.github.io/">
+<meta property="og:image" content="https://ribber-client.github.io/bilder/launcher.jpg">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="bilder/ribber.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="szene" aria-hidden="true"><img src="bilder/winterland.jpg" alt=""><canvas id="schnee"></canvas></div>
+
+<header class="kopf">
+  <a class="marke" href="#oben"><img src="bilder/ribber.png" alt="" width="30" height="30">Ribber</a>
+  <nav aria-label="Seite">
+    <a href="#profile">Profile</a>
+    <a href="#spiel">Im Spiel</a>
+    <a href="#skins">Skins</a>
+    <a href="#fragen">Fragen</a>
+    <a class="knopf klein" href="#download">Herunterladen</a>
+  </nav>
+</header>
+
+<main id="oben">
+  <section class="anfang">
+    <div>
+      <h1>Minecraft starten, Mods sind schon drin.</h1>
+      <p>Ribber ist ein Launcher für Windows. Er bringt zwei fertige Profile, ein eigenes HUD und einen Skin-Maker mit. Kostenlos.</p>
+      <div class="knoepfe">
+        <a class="knopf" data-datei="setup" href="download/Ribber-Setup-0.2.0.exe" download>Herunterladen</a>
+        <a class="knopf zweit" data-datei="zip" href="download/Ribber-0.2.0.zip" download>ZIP ohne Installation</a>
+      </div>
+      <p class="klein">Version <span data-wert="version">0.2.0</span>, <span data-wert="setup-mb">15</span> MB, Windows 10 und 11</p>
+    </div>
+    <img class="bild" src="bilder/launcher.jpg" width="1400" height="875" alt="Startseite von Ribber mit den Profilen Normal und PvP">
+  </section>
+
+  <section id="profile" class="paar">
+    <div>
+      <h2>Normal und PvP</h2>
+      <p>Normal ist für Survival und zum Bauen. PvP lässt alles weg, was viele Server verbieten, und läuft dafür schneller.</p>
+      <p>Beide gibt es für Minecraft 1.21.6 bis 1.21.11 und 26.1.2 bis 26.4. Jede Version hat eigene Welten. Eigene Profile legst du für jede Version an, die Fabric unterstützt.</p>
+    </div>
+    <div class="glas tabelle">
+      <table>
+        <thead><tr><th scope="col">Drin sind</th><th scope="col">Normal</th><th scope="col">PvP</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Mehr FPS<small>Sodium, FerriteCore, ImmediatelyFast, Entity Culling und mehr</small></th><td class="ja">ja</td><td class="ja">ja</td></tr>
+          <tr><th scope="row">HUD und Glas-Menüs<small>Glas UI, gehört zu Ribber</small></th><td class="ja">ja</td><td class="ja">ja</td></tr>
+          <tr><th scope="row">Zoom<small>Zoomify</small></th><td class="ja">ja</td><td class="ja">ja</td></tr>
+          <tr><th scope="row">Minimap und Weltkarte<small>Xaero</small></th><td class="ja">ja</td><td>nein</td></tr>
+          <tr><th scope="row">Rezepte<small>Roughly Enough Items</small></th><td class="ja">ja</td><td>nein</td></tr>
+          <tr><th scope="row">Kisten durchsuchen<small>Chest Tracker, Noob's Container Searcher</small></th><td class="ja">ja</td><td>nein</td></tr>
+          <tr><th scope="row">In Shulker-Kisten schauen<small>Shulker Box Tooltip</small></th><td class="ja">ja</td><td>nein</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="spiel">
+    <h2>Im Spiel</h2>
+    <p class="schmal">Die rechte Umschalttaste öffnet das Ribber-Menü. Dort schaltest du Anzeigen ein und ziehst sie an ihren Platz: FPS, CPS, Ping, Tasten, Koordinaten, Rüstung, Effekte, Uhrzeit, Tempo und Sprint. Ein eigenes Fadenkreuz geht auch.</p>
+    <div class="zwei-bilder">
+      <figure><img class="bild" loading="lazy" src="bilder/spiel-hud.jpg" width="1280" height="720" alt="Minecraft mit eingeschaltetem HUD"><figcaption>HUD im Spiel</figcaption></figure>
+      <figure><img class="bild" loading="lazy" src="bilder/spiel-menue.jpg" width="1280" height="720" alt="Das Ribber-Menü im Spiel"><figcaption>Menü mit der rechten Umschalttaste</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="skins">
+    <div class="paar umgekehrt">
+      <div class="glas figur">
+        <canvas id="figur" aria-label="Minecraft-Figur, zum Drehen ziehen"></canvas>
+        <div class="farben" id="farben"></div>
+        <button class="knopf zweit klein" id="zufall" type="button">Zufall</button>
+      </div>
+      <div>
+        <h2>Skin-Maker</h2>
+        <p>Hier kannst du die Farben schon einmal ausprobieren. In Ribber malst du danach direkt auf die Figur.</p>
+        <ul>
+          <li>Stift, Füllen, Schattieren und Farben ersetzen</li>
+          <li>Links und rechts gleichzeitig malen</li>
+          <li>Skin aus einem Foto machen</li>
+          <li>Skin eines anderen Spielers als Vorlage holen</li>
+          <li>Fertigen Skin gleich auf dein Konto setzen</li>
+        </ul>
+      </div>
+    </div>
+    <img class="bild einzeln" loading="lazy" src="bilder/skin-maker.jpg" width="1400" height="875" alt="Skin-Maker in Ribber: links die Werkzeuge, in der Mitte die Figur, rechts die Vorlage und die Farben">
+  </section>
+
+  <section>
+    <h2>Außerdem</h2>
+    <dl class="liste">
+      <div><dt>Mods, Texturen und Shader</dt><dd>Suchen, installieren und aktualisieren über Modrinth. Was eine Mod sonst noch braucht, kommt mit.</dd></div>
+      <div><dt>Hintergründe</dt><dd>Eigene Bilder und Videos oder deine Wallpaper aus der Wallpaper Engine, auch im Hauptmenü von Minecraft.</dd></div>
+      <div><dt>Abstürze</dt><dd>Stürzt Minecraft ab, liest Ribber das Protokoll und nennt dir den Grund, zum Beispiel zu wenig Arbeitsspeicher.</dd></div>
+      <div><dt>Mehrere Konten</dt><dd>Du kannst zwischen deinen Microsoft-Konten wechseln.</dd></div>
+      <div><dt>Ohne Internet</dt><dd>Der Einzelspieler geht auch offline.</dd></div>
+      <div><dt>Aussehen</dt><dd>Akzentfarbe, Glas, Schriftgröße und Animationen lassen sich einstellen.</dd></div>
+    </dl>
+  </section>
+
+  <section id="download">
+    <h2>Herunterladen</h2>
+    <div class="glas dateien">
+      <div class="datei">
+        <div><b>Setup</b><span>Mit Eintrag im Startmenü, ohne Admin-Rechte</span></div>
+        <a class="knopf" data-datei="setup" href="download/Ribber-Setup-0.2.0.exe" download>Setup, <span data-wert="setup-mb">15</span> MB</a>
+      </div>
+      <div class="datei">
+        <div><b>ZIP</b><span>Entpacken und Ribber.exe öffnen</span></div>
+        <a class="knopf zweit" data-datei="zip" href="download/Ribber-0.2.0.zip" download>ZIP, <span data-wert="zip-mb">15</span> MB</a>
+      </div>
+      <details>
+        <summary>Prüfsummen (SHA-256)</summary>
+        <p>Setup<code data-wert="setup-sha">726f395e8fb89b8675ad63634517fcb308e24837b256a32eb58233d5b158052f</code></p>
+        <p>ZIP<code data-wert="zip-sha">d51d64fbaf37f88386bef5500fb821fdc312841aecff4073bbf5694be764caa2</code></p>
+      </details>
+    </div>
+    <div class="paar gleich">
+      <div>
+        <h3>So geht es los</h3>
+        <ol>
+          <li>Setup öffnen. Windows warnt dabei vor einem unbekannten Herausgeber, weil Ribber keine gekaufte Signatur hat. Klick auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.</li>
+          <li>Ribber lädt den Prism Launcher (rund 21 MB). Darüber laufen Anmeldung und Spielstart.</li>
+          <li>Mit deinem Microsoft-Konto anmelden und auf „Spielen“ klicken. Beim ersten Mal lädt Minecraft einige hundert MB.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Das brauchst du</h3>
+        <ul>
+          <li>Windows 10 oder 11, 64 Bit</li>
+          <li>Minecraft Java Edition auf deinem Microsoft-Konto</li>
+          <li>8 GB Arbeitsspeicher</li>
+          <li>Rund 2 GB freien Platz</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="fragen">
+    <h2>Fragen</h2>
+    <div class="fragen">
+      <details><summary>Kostet Ribber etwas?</summary><p>Nein.</p></details>
+      <details><summary>Muss ich noch etwas installieren?</summary><p>Nein. Java lädt der Prism Launcher beim ersten Start. Fehlt auf Windows 10 WebView2, zeigt dir Ribber den Link von Microsoft.</p></details>
+      <details><summary>Windows lässt mich Ribber gar nicht öffnen</summary><p>Dann ist auf deinem PC die Smart App Control an. Sie sperrt Programme ohne gekaufte Signatur, und Ribber hat keine.</p></details>
+      <details><summary>Muss ich Minecraft gekauft haben?</summary><p>Ja. Ribber braucht ein Microsoft-Konto, zu dem die Java Edition gehört.</p></details>
+      <details><summary>Sieht Ribber mein Passwort?</summary><p>Nein. Du meldest dich im Browser bei Microsoft an, das übernimmt der Prism Launcher. Die Anmeldung bleibt auf deinem PC.</p></details>
+      <details><summary>Ist das PvP-Profil auf Servern erlaubt?</summary><p>Das legt jeder Server selbst fest. Das Profil hat keine Minimap und nichts, was dir im Kampf hilft, außer Zoom und HUD. Schau im Zweifel in die Regeln.</p></details>
+      <details><summary>Kann ich meine alten Welten mitnehmen?</summary><p>Ja. Öffne im Profil unter „Mehr“ den Ordner „Welten“ und kopier deine Welt hinein.</p></details>
+      <details><summary>Wo liegen meine Daten?</summary><p>In C:\Users\dein Name\Ribber. Dort sind Profile, Welten, Skins und Einstellungen.</p></details>
+      <details><summary>Wie bekomme ich Updates?</summary><p>Von selbst. Ribber lädt eine neue Version im Hintergrund, beim nächsten Öffnen ist sie da. Abschalten kannst du das unter Optionen, Hilfe.</p></details>
+      <details><summary>Wie werde ich Ribber wieder los?</summary><p>In den Windows-Einstellungen unter Apps. Deine Welten bleiben dabei liegen. Den Datenordner kannst du danach selbst löschen.</p></details>
+      <details><summary>Gibt es Ribber für Mac oder Linux?</summary><p>Nein.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Neu in <span data-wert="version">0.2.0</span></h2>
+    <ul class="schmal" data-liste="neu">
+      <li>Ribber hält sich selbst aktuell</li>
+      <li>Konto-Seite: Konten wechseln, Anmeldung erneuern, Spielzeit sehen</li>
+      <li>Neue Optionen, zum Beispiel Akzentfarbe, Fenstergröße und Vollbild</li>
+      <li>Skin-Maker mit Pinselgrößen, Ansichten, Farbtönen und Vorlagen</li>
+      <li>Starts lassen sich abbrechen, offline spielen geht auch</li>
+      <li>Abstürze werden erklärt, Protokolle lassen sich ansehen und kopieren</li>
+      <li>Profile kopieren, Server direkt beim Start betreten</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.</p>
+  <p>Ribber nutzt den <a href="https://prismlauncher.org/">Prism Launcher</a> (GPL-3.0) und lädt Mods von <a href="https://modrinth.com/">Modrinth</a>. Die Mods gehören ihren Entwicklern.</p>
+  <p>Diese Seite setzt keine Cookies und lädt nichts von anderen Servern.</p>
+  <p class="unten"><a href="impressum.html">Impressum und Datenschutz</a><button type="button" id="schneeKnopf" aria-pressed="true">Schnee aus</button></p>
+</footer>
+
+<script src="figur.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>

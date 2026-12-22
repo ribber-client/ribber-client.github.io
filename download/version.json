@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "neu": {
+    "0.2.0": [
+      "Ribber hält sich selbst aktuell",
+      "Konto-Seite: Konten wechseln, Anmeldung erneuern, Spielzeit sehen",
+      "Neue Optionen, zum Beispiel Akzentfarbe, Fenstergröße und Vollbild",
+      "Skin-Maker mit Pinselgrößen, Ansichten, Farbtönen und Vorlagen",
+      "Starts lassen sich abbrechen, offline spielen geht auch",
+      "Abstürze werden erklärt, Protokolle lassen sich ansehen und kopieren",
+      "Profile kopieren, Server direkt beim Start betreten"
+    ]
+  },
+  "dateien": {
+    "Ribber-Setup-0.2.0.exe": {
+      "bytes": 14793216,
+      "sha256": "726f395e8fb89b8675ad63634517fcb308e24837b256a32eb58233d5b158052f"
+    },
+    "Ribber-0.2.0.zip": {
+      "bytes": 14677901,
+      "sha256": "d51d64fbaf37f88386bef5500fb821fdc312841aecff4073bbf5694be764caa2"
+    }
+  },
+  "signatur": "SlEDXp3HfEUVpSN3uw8drBB6zi8+9MeeEX/qEWlJ1xuUn53OitsdAa65NhSsfgzCsGKfBvH35aHp8hLZOfqwXzvszZpW4aFzke8ERGZySWTz+c1Pf5Avi+AhPe9VJLe/ko/KAnDMxnb0mJbl0JGyf/kLEwAmcQEJ8bmy7rn7N1+kfUa+Avgd4t50owmayO1vLd+en9WLgWFUCY/8nKjsDIBRQmTWU9PsmwaUsTV0z36nOsbgWj3BGwuZSCDj8S7HlLOlQKlBKwt7veLqJ1dsgV+hLgAeBjlYK1h4E1KS1g4Ugddl2RU696t1PjspgQ793o15Ie2HiWjAMgjada9Z06fFJKaBNln2aKaWE521uA9VpltBIa4auDoO150+5Rb1Bd3NqQAe9MLu8sR9RTCTkRiV8HL1MGtK4LBSNkCXY3fev8t9oDxuzWqS+hCcwB+EcDXskuYBdjyVwXhqI7Su5CHpFY5KQr4q9nRu10+2ZiB8ywIHYU2Xa7sfz98LWQFn"
+}
