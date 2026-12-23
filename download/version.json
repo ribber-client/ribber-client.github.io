@@ -1,6 +1,18 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "neu": {
+    "0.4.0": [
+      "Über 50 neue Funktionen im Ribber-Menü im Spiel (rechte Umschalttaste), ab Minecraft 26.1. Sie sind aus, bis du sie einschaltest. Für 1.21.6 bis 1.21.11 kommen sie mit dem nächsten Update",
+      "Hitboxen, leuchtende Gegenstände am Boden, Lichtlevel, Chunk-Grenzen und Leben über den Köpfen",
+      "Freelook, Fullbright, ohne Nebel, eigene Tageszeit und eigenes Wetter",
+      "Neue Anzeigen wie Kompass, Reichweite, Combo oder Totems, und welcher Song gerade in Spotify läuft",
+      "Mit Freunden spielen: Normal und PvP bekommen ab Minecraft 26.1 beim nächsten Start die Mod Essential dazu (rund 54 MB). Im Ribber-Menü gibt es dafür den Reiter „Freunde“",
+      "Das Menü hat jetzt mehr Reiter und eine Suche, und die Anzeigen weichen der Minimap aus",
+      "Neue Seite „Sounds“: eigene Sounds für Mobs, aus MP3, WAV, OGG oder M4A",
+      "Deine Sounds klingen im Spiel immer gleich, auch beim Creeper und bei Babys",
+      "Sounds zuschneiden, lauter oder leiser machen und mit einem Klick ins Spiel holen",
+      "Auf der Seite „Texturen“ lassen sich jetzt auch Mobs in 3D bemalen"
+    ],
     "0.3.0": [
       "Neue Seite „Texturen“: eigene Texture Packs für alle Blöcke oder nur für einzelne",
       "Blöcke direkt in 3D bemalen, auch Truhen, Türen und Betten",
@@ -24,14 +36,14 @@
     ]
   },
   "dateien": {
-    "Ribber-Setup-0.3.0.exe": {
-      "bytes": 14942720,
-      "sha256": "0d803180c61f8f6efecd959e19eba5fc0c19a12163adcb4a98f93d7250a04e6f"
+    "Ribber-Setup-0.4.0.exe": {
+      "bytes": 16014848,
+      "sha256": "6eb26f04447ff02ed8c41d0950f4d7192f045a0c8717fc63fac5e5f1a6677722"
     },
-    "Ribber-0.3.0.zip": {
-      "bytes": 14827126,
-      "sha256": "d3b21548c8ecd474dcc3a003ea87d60ba89c87600a71fd770b0076688f967805"
+    "Ribber-0.4.0.zip": {
+      "bytes": 15899570,
+      "sha256": "4e11b31c421f377f0506cb3c48b6d642a56950f9b0d92922a8b77d2e9a579959"
     }
   },
-  "signatur": "QvkTc+3QxYaPjnZecRjEGlZI+tWnmblmdjEmi4+lCJs7DhMtZ7inA7uaHacZn7B4TYX0h3+XZa4ymUhmLQ5jZAkHSyqoi0c9sHAKvJ68BlS2IEXVlh1cz5hUkk+R1k7Lx+9UJsc3pTYKv1gf+egb1oio91EdPEGOhmhVRiLKVmr1UPTFQ2wIWFZKev0bZ0U4Xe/ddApBhFQPGbQ8RkvPtWe7Dn10d41s2kiX0AhSm350Snc+jZywMLyzqy8GUYNy5hXuMDVugSdoy4JvhPIEFCwXgiJOdAQt6a5vvkzVKCSOwLueBRB0D7DRM5x+CxGWCEO1H812vnLO6UIjL/hVip1LsfNIDORoKpqfDi7DuE8DTK2j3R2DZJiqCtxeJOyG5txEQ53VFrj4oAhvWSlaOU3VPyvm9wDdArHAf9M6oYf+fBqRcnqaeTENGcQ7Z0bU9spIjK0EtOS9fM3YtGLbeNzPOAVt6cdtHlQGhQnTuDUKvtXqEvpJf6y9+hEWoFtd"
+  "signatur": "s4aZXolj6u6CP5AnLJTcjd0kD3JQUm/4FINhH95e4y6y8dyPt5I0UnlXqR/a+MaesT+39KdSr+CXF5mbcr0BIFjjwk1PzSWTZzfW2HZTtVqGUnzCcu5hd+yEYgLkTxwoWNEn6KH3R6eYzwBvVV0b9MA9pTaNL+7M8tuQXbc/ylQrMbzbZK4puqeD/0CSf1nUXfW1TB8zztD8JegJnsF0DbqZT3Xr6sFo6U1EoBlr0brU9HTIRpwHZHFV/CJ6Y8AM+SjgbPgi4LSIa3NOEnYLKFlR6KLHSbZrRLAlEh8S47AV4dn6DYTWTAsO7IDnEH1c4oZsVGU5TMhY4hGi/fJrFOTYahqLYVp4zfe3cSSD/pUBc5pmG0/o5aAqBNbY0uyZ6keonrMNxrV0yxRXcEoeUGSeNM/i/bEKfdk+PQDYROFAI07Gwk/is0auszmf7UKy4jAw1SIrJu9sv1IKFDR7L3ZGFe5VI4uS5NQTIDpIisaAoDSH1yUcgYrPYFItqgMB"
 }
