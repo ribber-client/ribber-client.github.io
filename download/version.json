@@ -1,8 +1,11 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "neu": {
+    "0.4.1": [
+      "Die Mod Roughly Enough Items (Rezepte neben dem Inventar) ist nicht mehr dabei. Aus deinem Profil Normal verschwindet sie beim nächsten Start"
+    ],
     "0.4.0": [
-      "Über 50 neue Funktionen im Ribber-Menü im Spiel (rechte Umschalttaste), ab Minecraft 26.1. Sie sind aus, bis du sie einschaltest. Für 1.21.6 bis 1.21.11 kommen sie mit dem nächsten Update",
+      "Über 50 neue Funktionen im Ribber-Menü im Spiel (rechte Umschalttaste), ab Minecraft 26.1. Sie sind aus, bis du sie einschaltest. Für 1.21.6 bis 1.21.11 kommen sie mit einem der nächsten Updates",
       "Hitboxen, leuchtende Gegenstände am Boden, Lichtlevel, Chunk-Grenzen und Leben über den Köpfen",
       "Freelook, Fullbright, ohne Nebel, eigene Tageszeit und eigenes Wetter",
       "Neue Anzeigen wie Kompass, Reichweite, Combo oder Totems, und welcher Song gerade in Spotify läuft",
@@ -36,14 +39,14 @@
     ]
   },
   "dateien": {
-    "Ribber-Setup-0.4.0.exe": {
-      "bytes": 16014848,
-      "sha256": "6eb26f04447ff02ed8c41d0950f4d7192f045a0c8717fc63fac5e5f1a6677722"
+    "Ribber-Setup-0.4.1.exe": {
+      "bytes": 16017408,
+      "sha256": "99281243cafba6853c2c3d37789e809a17872a38e474736844a0e866f4abf388"
     },
-    "Ribber-0.4.0.zip": {
-      "bytes": 15899570,
-      "sha256": "4e11b31c421f377f0506cb3c48b6d642a56950f9b0d92922a8b77d2e9a579959"
+    "Ribber-0.4.1.zip": {
+      "bytes": 15901927,
+      "sha256": "c6aa9ce74aa7cfe9847d93b83a48ffb3d139c8a9de9daf77e882c4d03acec8e8"
     }
   },
-  "signatur": "s4aZXolj6u6CP5AnLJTcjd0kD3JQUm/4FINhH95e4y6y8dyPt5I0UnlXqR/a+MaesT+39KdSr+CXF5mbcr0BIFjjwk1PzSWTZzfW2HZTtVqGUnzCcu5hd+yEYgLkTxwoWNEn6KH3R6eYzwBvVV0b9MA9pTaNL+7M8tuQXbc/ylQrMbzbZK4puqeD/0CSf1nUXfW1TB8zztD8JegJnsF0DbqZT3Xr6sFo6U1EoBlr0brU9HTIRpwHZHFV/CJ6Y8AM+SjgbPgi4LSIa3NOEnYLKFlR6KLHSbZrRLAlEh8S47AV4dn6DYTWTAsO7IDnEH1c4oZsVGU5TMhY4hGi/fJrFOTYahqLYVp4zfe3cSSD/pUBc5pmG0/o5aAqBNbY0uyZ6keonrMNxrV0yxRXcEoeUGSeNM/i/bEKfdk+PQDYROFAI07Gwk/is0auszmf7UKy4jAw1SIrJu9sv1IKFDR7L3ZGFe5VI4uS5NQTIDpIisaAoDSH1yUcgYrPYFItqgMB"
+  "signatur": "DfRAeLpgTQugt1xzmZ6zkkBUzxDI+JLHuEaRFzuY51h591VcDQzdfenSV1eWPaTX+9Fhi9/7JW6Yk0lNi8k9A1YnerrZYzTNHXY/Yk9UADpt8Nk9ux3uIv8WQEjrD90peEXAKuX4HOpLOwD23cdWUuyf2d6VfdkpW8Zv4rxdGC7LoJNepzD2gUfsT1mLX+Km9BgcdEgOVACkOu6865cEhfNVRDn3uhVxzysdImt3fZe9AK8k/YUdNuRKE9+O2GIynjFd76P16eSW3gcIRcutDs7JIVdNfRak5HQK27G8ivcHNlCRehx7UfLqzMt2KEQn3S6NlkCwEaQCoWnJEf2NEFvEX9AMKiKSme8e9ATRP5k7yKXU9nLLWewhCHMeB57tTGtshS/IFkTb4+Lj1CU0sYdL6ulbj92p08vCQcqQh3v4NBOR95z0suMIBUdED/CzK3oi030z8aYmg7bJABGr2RhBHaDTS0JtyyrTl5RDXJlCRdHDWW53GcV4Oy+QGx/w"
 }
