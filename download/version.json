@@ -1,6 +1,15 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "neu": {
+    "0.4.2": [
+      "Neue Seite „Cosmetics“: fast 400 Hüte, Flügel, Umhänge, Begleiter, Auren, Spuren und mehr, alle kostenlos",
+      "Viele davon leuchten, brennen, blitzen oder bewegen sich, und fast alle kannst du einfärben",
+      "Outfits merken, Favoriten mit Stern, Zufall für zwischendurch",
+      "Andere mit Ribber sehen dich so, wenn du es einschaltest, auch auf Servern",
+      "Im Spiel geht im Ribber-Menü (rechte Umschalttaste) dasselbe wie im Launcher. Umziehen siehst du sofort, die anderen ein paar Sekunden später",
+      "Die über 50 Funktionen aus 0.4.0 und die Mod Essential gibt es jetzt auch für Minecraft 1.21.6 bis 1.21.11",
+      "Viele kleine Fehler behoben, im Launcher und im Spiel"
+    ],
     "0.4.1": [
       "Die Mod Roughly Enough Items (Rezepte neben dem Inventar) ist nicht mehr dabei. Aus deinem Profil Normal verschwindet sie beim nächsten Start"
     ],
@@ -39,14 +48,14 @@
     ]
   },
   "dateien": {
-    "Ribber-Setup-0.4.1.exe": {
-      "bytes": 16017408,
-      "sha256": "99281243cafba6853c2c3d37789e809a17872a38e474736844a0e866f4abf388"
+    "Ribber-Setup-0.4.2.exe": {
+      "bytes": 30256640,
+      "sha256": "3508572ca4fc9024c8a6882b4f08ff60535915a034bdcff30811e420dcda24e3"
     },
-    "Ribber-0.4.1.zip": {
-      "bytes": 15901927,
-      "sha256": "c6aa9ce74aa7cfe9847d93b83a48ffb3d139c8a9de9daf77e882c4d03acec8e8"
+    "Ribber-0.4.2.zip": {
+      "bytes": 30141224,
+      "sha256": "8d3e85de3e8a32b308fa646d7de4088b3cef9fc46486408dc52203678064db1d"
     }
   },
-  "signatur": "DfRAeLpgTQugt1xzmZ6zkkBUzxDI+JLHuEaRFzuY51h591VcDQzdfenSV1eWPaTX+9Fhi9/7JW6Yk0lNi8k9A1YnerrZYzTNHXY/Yk9UADpt8Nk9ux3uIv8WQEjrD90peEXAKuX4HOpLOwD23cdWUuyf2d6VfdkpW8Zv4rxdGC7LoJNepzD2gUfsT1mLX+Km9BgcdEgOVACkOu6865cEhfNVRDn3uhVxzysdImt3fZe9AK8k/YUdNuRKE9+O2GIynjFd76P16eSW3gcIRcutDs7JIVdNfRak5HQK27G8ivcHNlCRehx7UfLqzMt2KEQn3S6NlkCwEaQCoWnJEf2NEFvEX9AMKiKSme8e9ATRP5k7yKXU9nLLWewhCHMeB57tTGtshS/IFkTb4+Lj1CU0sYdL6ulbj92p08vCQcqQh3v4NBOR95z0suMIBUdED/CzK3oi030z8aYmg7bJABGr2RhBHaDTS0JtyyrTl5RDXJlCRdHDWW53GcV4Oy+QGx/w"
+  "signatur": "JSSIM3B91dMfKV85f0pfmn2Bqz2q4AM+RaTiDChzgx7LmSc10NGtS/QL3ZPJJbgUZnjrCA83rdkemVi8yfObkKvdaESmTP5Nb8Px/pPjWadKQ0iRclCvFBOuM4dIo6cSVZqlxs5sYu6hqlMrrD0CScAuW0FY3AeAagMcHLRxNgxAbgOsQXpM9ypjTvtPBhpegP8slFllv4UpXYA3DGOuaAqDlB9cbewZsjOIjgYWpsMxUJsl5L/VbvLmUf/unVlfNrGfamgFWlRPJwiIpTFhfSgins4Nr9HDdlwRwCDFeR/+7+c14VvuA/8rvJd1iIQ+CsjhTy8z/85wKITweLEl6LPgzCgYriESuH+/gHM6iX2ToMqVvJAKc/jTyEeYaL/adr/IrW7u5EvVVVCK2jiydS62Bbvqus2TmvfGGkVKi0UdJ904YYXejrU4zpEoJkcmrw0kywTrFOYaYl0+rnHUZpSZ7wfV4saVF851jyB8OJHTpujPjThXUGaqGUu30Gaq"
 }

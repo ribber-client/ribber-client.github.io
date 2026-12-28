@@ -133,24 +133,25 @@ function laufPose(t) {
 
 /* ---------- WebGL-Zeichner ---------- */
 const SKIN_VS = `
-attribute vec3 a_pos; attribute vec2 a_uv; attribute vec3 a_n; attribute vec2 a_info;
+attribute vec3 a_pos; attribute vec2 a_uv; attribute vec3 a_n; attribute vec2 a_info; attribute vec4 a_rand;
 uniform mat4 u_proj; uniform mat4 u_view; uniform mat4 u_teile[6];
-varying vec2 v_uv; varying float v_hell; varying float v_aussen;
+varying vec2 v_uv; varying float v_hell; varying float v_aussen; varying vec4 v_rand;
 void main() {
   mat4 m = u_teile[int(a_info.x + 0.5)];
   vec4 p = u_view * m * vec4(a_pos, 1.0);
   vec3 n = normalize((u_view * m * vec4(a_n, 0.0)).xyz);
   v_hell = 0.5 + 0.5 * max(dot(n, normalize(vec3(-0.35, 0.55, 0.78))), 0.0);
-  v_uv = a_uv; v_aussen = a_info.y;
+  v_uv = a_uv; v_aussen = a_info.y; v_rand = a_rand;
   gl_Position = u_proj * p;
 }`;
 const SKIN_FS = `
 precision highp float;
 uniform sampler2D u_tex; uniform float u_aussenAlpha; uniform vec4 u_mark; // Mauszeiger: x, y, Breite, Höhe (0 = keiner)
-varying vec2 v_uv; varying float v_hell; varying float v_aussen;
+varying vec2 v_uv; varying float v_hell; varying float v_aussen; varying vec4 v_rand;
 void main() {
-  vec4 c = texture2D(u_tex, v_uv);
-  vec2 t = floor(v_uv * 64.0) - u_mark.xy;
+  vec2 uv = clamp(v_uv, v_rand.xy, v_rand.zw); // die Kantenglättung greift sonst auf das Bild daneben über
+  vec4 c = texture2D(u_tex, uv);
+  vec2 t = floor(uv * 64.0) - u_mark.xy;
   bool markiert = u_mark.z > 0.5 && t.x >= 0.0 && t.y >= 0.0 && t.x < u_mark.z && t.y < u_mark.w;
   if (v_aussen > 0.5) {
     if (c.a < 0.1) { if (!markiert) discard; c = vec4(1.0, 1.0, 1.0, 0.5); }
@@ -163,7 +164,7 @@ void main() {
 
 class SkinGL {
   constructor(canvas, { erhalten = false, groesse = null } = {}) {
-    const gl = canvas.getContext("webgl", { alpha: true, antialias: true, premultipliedAlpha: false, preserveDrawingBuffer: erhalten });
+    const gl = canvas.getContext("webgl", { alpha: true, antialias: true, premultipliedAlpha: true, preserveDrawingBuffer: erhalten }); // so mischt zeichne()
     if (!gl) throw new Error("WebGL fehlt");
     this.canvas = canvas;
     this.gl = gl;
@@ -191,29 +192,12 @@ class SkinGL {
 
   aufbauen() {
     const gl = this.gl;
-    const shader = (typ, text) => {
-      const s = gl.createShader(typ);
-      gl.shaderSource(s, text);
-      gl.compileShader(s);
-      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
-      return s;
-    };
-    const p = gl.createProgram();
-    gl.attachShader(p, shader(gl.VERTEX_SHADER, SKIN_VS));
-    gl.attachShader(p, shader(gl.FRAGMENT_SHADER, SKIN_FS));
-    gl.linkProgram(p);
-    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
-    gl.useProgram(p);
+    this.fassung = (this.fassung || 0) + 1; // wer noch auf dieser Fläche zeichnet, merkt daran, dass alles neu ist
+    this.programm = this.programmBauen(SKIN_VS, SKIN_FS);
     this.ort = {};
-    for (const n of ["u_proj", "u_view", "u_teile", "u_tex", "u_aussenAlpha", "u_mark"]) this.ort[n] = gl.getUniformLocation(p, n);
+    for (const n of ["u_proj", "u_view", "u_teile", "u_tex", "u_aussenAlpha", "u_mark"]) this.ort[n] = gl.getUniformLocation(this.programm, n);
     this.puffer = gl.createBuffer();
-    gl.bindBuffer(gl.ARRAY_BUFFER, this.puffer);
-    const attr = [["a_pos", 3, 0], ["a_uv", 2, 12], ["a_n", 3, 20], ["a_info", 2, 32]];
-    for (const [name, anzahl, versatz] of attr) {
-      const ort = gl.getAttribLocation(p, name);
-      gl.enableVertexAttribArray(ort);
-      gl.vertexAttribPointer(ort, anzahl, gl.FLOAT, false, 40, versatz);
-    }
+    this.binden();
     this.tex = gl.createTexture();
     gl.bindTexture(gl.TEXTURE_2D, this.tex);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
@@ -221,6 +205,33 @@ class SkinGL {
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     gl.uniform1i(this.ort.u_tex, 0);
+  }
+
+  programmBauen(ecken, punkte) {
+    const gl = this.gl;
+    const p = gl.createProgram();
+    for (const [typ, text] of [[gl.VERTEX_SHADER, ecken], [gl.FRAGMENT_SHADER, punkte]]) {
+      const s = gl.createShader(typ);
+      gl.shaderSource(s, text);
+      gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+      gl.attachShader(p, s);
+    }
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    return p;
+  }
+
+  // Programm und Puffer der Figur einstellen (am Anfang und nachdem jemand anderes gezeichnet hat)
+  binden() {
+    const gl = this.gl;
+    gl.useProgram(this.programm);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.puffer);
+    for (const [name, anzahl, versatz] of [["a_pos", 3, 0], ["a_uv", 2, 12], ["a_n", 3, 20], ["a_info", 2, 32], ["a_rand", 4, 40]]) {
+      const ort = gl.getAttribLocation(this.programm, name);
+      gl.enableVertexAttribArray(ort);
+      gl.vertexAttribPointer(ort, anzahl, gl.FLOAT, false, 56, versatz);
+    }
   }
 
   modell(slim) {
@@ -235,7 +246,7 @@ class SkinGL {
       const [ru, rv, rw, rh] = f.r;
       const u0 = (ru + eps) / 64, u1 = (ru + rw - eps) / 64, v0 = (rv + eps) / 64, v1 = (rv + rh - eps) / 64;
       const p = (s, t) => [0, 1, 2].map((q) => f.o[q] + f.a[q] * s + f.b[q] * t);
-      const ecke = (s, t, u, v) => daten.push(...p(s, t), u, v, ...f.n, f.teil, f.aussen ? 1 : 0);
+      const ecke = (s, t, u, v) => daten.push(...p(s, t), u, v, ...f.n, f.teil, f.aussen ? 1 : 0, u0, v0, u1, v1);
       ecke(0, 0, u0, v0); ecke(1, 0, u1, v0); ecke(1, 1, u1, v1);
       ecke(0, 0, u0, v0); ecke(1, 1, u1, v1); ecke(0, 1, u0, v1);
     }
@@ -270,15 +281,17 @@ class SkinGL {
     const { width: w, height: h } = this.canvas;
     const k = this.kamera;
     this.proj = M4.persp(0.52, w / Math.max(h, 1), 4, 400);
-    this.view = M4.mal(M4.versch(0, 0, -70 / k.zoom), M4.mal(M4.rotX(k.pitch), M4.mal(M4.rotY(k.yaw), M4.versch(0, -16.5, 0))));
-    const p = this.pose || {};
-    this.teilM = this.teile.map((t) => {
-      let r = M4.ident();
-      if (t.id === "kopf") r = M4.mal(M4.rotY(p.kopfYaw || 0), M4.rotX(p.kopfPitch || 0));
-      else if (t.id !== "koerper") r = M4.mal(M4.rotZ(p[t.id + "Z"] || 0), M4.rotX(p[t.id] || 0));
-      const [x, y, z] = t.dreh;
-      return M4.mal(M4.versch(x, y, z), M4.mal(r, M4.versch(-x, -y, -z)));
-    });
+    this.view = M4.mal(M4.versch(0, 0, -70 / k.zoom), M4.mal(M4.rotX(k.pitch), M4.mal(M4.rotY(k.yaw), M4.versch(0, -(k.y ?? 16.5), 0))));
+    this.teilM = this.teile.map((t) => this.teilMatrix(t, this.pose || {}));
+  }
+
+  /** Lage eines Körperteils in einer Haltung. */
+  teilMatrix(t, p) {
+    let r = M4.ident();
+    if (t.id === "kopf") r = M4.mal(M4.rotY(p.kopfYaw || 0), M4.rotX(p.kopfPitch || 0));
+    else if (t.id !== "koerper") r = M4.mal(M4.rotZ(p[t.id + "Z"] || 0), M4.rotX(p[t.id] || 0));
+    const [x, y, z] = t.dreh;
+    return M4.mal(M4.versch(x, y, z), M4.mal(r, M4.versch(-x, -y, -z)));
   }
 
   zeichne({ aussenAlpha = 1, mark = null } = {}) {
@@ -315,6 +328,10 @@ class SkinGL {
       gl.depthMask(aussenAlpha >= 1);
       reihe(this.anzahl);
       gl.depthMask(true);
+    }
+    if (this.danach) { // Cosmetics (cosmetics.js)
+      this.danach();
+      this.binden();
     }
   }
 
